@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Vanilla News</title>
+  <link>https://cw12574.github.io/vanilla-news/</link>
+  <description>The news, but without all the opinions.</description>
+  <language>en-us</language>
+  <lastBuildDate>Tue, 22 Dec 2026 14:47:57 +0000</lastBuildDate>
+  <atom:link href="https://cw12574.github.io/vanilla-news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Amy Klobuchar appoints Kelly Morrison to Senate seat</title>
+    <link>https://cw12574.github.io/vanilla-news/story/5abcf5ef7d.html</link>
+    <guid isPermaLink="false">vanilla-5abcf5ef7d-1797945113</guid>
+    <pubDate>Tue, 22 Dec 2026 13:11:53 +0000</pubDate>
+    <description>Governor-elect Amy Klobuchar announced the appointment of U.S. Representative Kelly Morrison to fill her Senate seat.</description>
+  </item>
+  <item>
+    <title>Representative Lauren Boebert resigns from Congress</title>
+    <link>https://cw12574.github.io/vanilla-news/story/44b724501a.html</link>
+    <guid isPermaLink="false">vanilla-44b724501a-1797949711</guid>
+    <pubDate>Tue, 22 Dec 2026 14:28:31 +0000</pubDate>
+    <description>Representative Lauren Boebert announced her immediate resignation from Congress on Monday.</description>
+  </item>
+  <item>
+    <title>JD Vance wins Turning Point USA presidential straw poll</title>
+    <link>https://cw12574.github.io/vanilla-news/story/851aa87bc7.html</link>
+    <guid isPermaLink="false">vanilla-851aa87bc7-1797945305</guid>
+    <pubDate>Tue, 22 Dec 2026 13:15:05 +0000</pubDate>
+    <description>Vice President JD Vance won the Turning Point USA presidential straw poll, though he faced interruptions during his speech at the event.</description>
+  </item>
+  <item>
+    <title>Philip Young sentenced to life in prison</title>
+    <link>https://cw12574.github.io/vanilla-news/story/acdcaf2800.html</link>
+    <guid isPermaLink="false">vanilla-acdcaf2800-1797950280</guid>
+    <pubDate>Tue, 22 Dec 2026 14:38:00 +0000</pubDate>
+    <description>Philip Young received a life sentence on Monday for crimes against his former wife, Joanne Young.</description>
+  </item>
+  <item>
+    <title>Congress passes legislation restricting AI chip exports</title>
+    <link>https://cw12574.github.io/vanilla-news/story/6748530630.html</link>
+    <guid isPermaLink="false">vanilla-6748530630-1797949995</guid>
+    <pubDate>Tue, 22 Dec 2026 14:33:15 +0000</pubDate>
+    <description>The US House of Representatives and the US Senate passed legislation to restrict the export of advanced AI chips.</description>
+  </item>
+  <item>
+    <title>Payton Gendron convicted on federal hate crime charges</title>
+    <link>https://cw12574.github.io/vanilla-news/story/23b32a7c9c.html</link>
+    <guid isPermaLink="false">vanilla-23b32a7c9c-1797950071</guid>
+    <pubDate>Tue, 22 Dec 2026 14:34:31 +0000</pubDate>
+    <description>Payton Gendron was convicted on 27 federal charges, including hate crimes, for a 2022 shooting at a Buffalo supermarket.</description>
+  </item>
+  <item>
+    <title>Former ambassador Victor Manuel Rocha agrees to lose US citizenship</title>
+    <link>https://cw12574.github.io/vanilla-news/story/5667565df1.html</link>
+    <guid isPermaLink="false">vanilla-5667565df1-1797945996</guid>
+    <pubDate>Tue, 22 Dec 2026 13:26:36 +0000</pubDate>
+    <description>Former ambassador Victor Manuel Rocha agreed to have his American citizenship stripped from him.</description>
+  </item>
+  <item>
+    <title>Utah parole board denies parole for Ruby Franke and Jodi Hildebrandt</title>
+    <link>https://cw12574.github.io/vanilla-news/story/d446a7e331.html</link>
+    <guid isPermaLink="false">vanilla-d446a7e331-1797945445</guid>
+    <pubDate>Tue, 22 Dec 2026 13:17:25 +0000</pubDate>
+    <description>The Utah Board of Pardons and Parole denied parole for Ruby Franke and Jodi Hildebrandt, scheduling their next hearings for 2032.</description>
+  </item>
+  <item>
+    <title>Timothée Chalamet discusses artificial intelligence on Saturday Night Live</title>
+    <link>https://cw12574.github.io/vanilla-news/story/e84e003d08.html</link>
+    <guid isPermaLink="false">vanilla-e84e003d08-1797950105</guid>
+    <pubDate>Tue, 22 Dec 2026 14:35:05 +0000</pubDate>
+    <description>Actor Timothée Chalamet advocated for artificial intelligence guardrails during his Saturday Night Live appearance, drawing praise from Democratic lawmakers.</description>
+  </item>
+</channel>
+</rss>

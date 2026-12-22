@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How this works | Vanilla News</title>
+<meta name="description" content="US news reduced to the facts reported by outlets across the political spectrum.">
+<link rel="alternate" type="application/rss+xml" title="Vanilla News" href="https://cw12574.github.io/vanilla-news/feed.xml">
+<link rel="stylesheet" href="static/style.css">
+<link rel="preload" href="static/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the news</a>
+<header class="masthead ">
+  <a class="nameplate" href="index.html">Vanilla News</a>
+  
+</header>
+<main id="main">
+
+<article class="page">
+  <h1>How this works</h1>
+  <p class="standfirst">Most news comes wrapped in opinion. Vanilla News keeps only the facts: what happened, who said what, and the numbers, each linked to the reports it came from.</p>
+  <h2>What gets printed</h2>
+  <p>A story is printed only when several independent outlets, with a range of editorial viewpoints, reported it. Within a story, we use facts that more than one outlet reported. A fact from a single outlet is printed only with that outlet named in the sentence. A claim that rests only on unnamed sources is left out unless at least two outlets reported it.</p>
+  <p>When outlets give different figures or accounts, we don't choose between them. We print both, under "Where reports differ", each with its source.</p>
+  <h2>What gets left out</h2>
+  <p>Opinion, analysis, predictions, guesses about motives, and descriptive words that judge (such as "controversial", "radical" or "slammed"). If a named person gave an opinion, we can report that they said it, attributed to them. We never print it as our own.</p>
+  <h2>How a story is made</h2>
+  <ol class="steps">
+    <li><strong>Collect.</strong> Three times a day we read the public feeds of 46 US outlets (<a href="sources.html">see the list</a>). We skip opinion sections, sport and entertainment.</li>
+    <li><strong>Group.</strong> Articles about the same event are grouped into one story. Stories are ranked by how many different outlets covered them.</li>
+    <li><strong>Extract.</strong> For up to eight reports per story, an AI model lists each checkable claim, with an exact quotation from the article as evidence. If that quotation can't be found word for word in the article, we drop the claim. That check is done by our code, not a model.</li>
+    <li><strong>Corroborate.</strong> Claims that state the same fact are merged. Our code, not a model, counts how many outlets reported each fact.</li>
+    <li><strong>Write.</strong> A model writes the story from those facts only, under a fixed <a href="#style">style guide</a>. Every sentence must cite the facts it uses.</li>
+    <li><strong>Check.</strong> Before anything is printed:
+      <ul>
+        <li>A separate model checks every sentence against the original quotations.</li>
+        <li>Our code checks every sentence against a list of loaded words.</li>
+        <li>Two automated readers with opposite political views look for opinion, slanted wording, and wording that would change if the people involved were swapped.</li>
+      </ul>
+      A draft that fails is rewritten once. Sentences that still fail are removed. A story that still reads as slanted isn't printed, and is listed in the <a href="fairness.html">edition notes</a>.</li>
+  </ol>
+  <h2>Photos</h2>
+  <p>Photos come from Wikimedia Commons and are free to reuse. Each one shows the main person or place in the story. They're file photos, not pictures of the event itself, and each is credited to its photographer with its licence.</p>
+  <h2 id="style">Style guide</h2>
+  <p>Plain sentences. "Said", never "slammed" or "admitted". People named the same way whoever they are. No adjectives of judgement. Numbers exactly as reported. No "critics say": we name who said it, or leave it out. Headlines say literally what happened.</p>
+  <h2>Limits</h2>
+  <p>Agreement between outlets is strong evidence, but it isn't proof. Outlets can repeat the same mistake. Choosing which facts to include is itself a judgement, which is why every story links to all of its sources. Paywalled outlets give us only their headline and summary.</p>
+  <p>Vanilla News is a prototype and has no human editors. If something is wrong, the source notes under each story show where it came from.</p>
+</article>
+
+</main>
+<footer class="colophon">
+  <nav aria-label="About this paper">
+    <a href="how.html" aria-current="page">How this works</a>
+    <a href="sources.html">Our sources</a>
+    <a href="fairness.html">Edition notes</a>
+    <a href="feed.xml">RSS feed</a>
+  </nav>
+  <p>Vanilla News is a prototype. Every story is written and checked automatically from other outlets' reporting, without human editors, so mistakes are possible. Each sentence links to the reports it comes from.</p>
+</footer>
+</body>
+</html>
